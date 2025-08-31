@@ -1,7 +1,6 @@
 # 🏦 AI Banking Assistant with Spring Boot, PostgreSQL, OpenAI & RAG
 
-This project implements an **AI-powered banking assistant** for **Ecuador Demo Bank**, enhanced with **Retrieval-Augmented Generation (RAG)**.  
-The assistant is capable of:
+This project implements an **AI-powered banking assistant** for **Ecuador Demo Bank**, enhanced with **e assistant is capable of:
 
 - Answering customer queries about financial products using **semantic search** over a vector database (pgvector + PostgreSQL).  
 - Providing **accurate, up-to-date product information** retrieved from the `financial_products` table.  
